@@ -42,6 +42,8 @@ make check
 
 For docs or packaging changes, `make validate` is the fuller run. Use `make docs` to preview the tutorial locally, and `make docs-check` to run the strict docs build and frontmatter check.
 
+`make clean` removes Maven build outputs and generated `site/` files.
+
 ## Repository map
 
 - `modules/` contains the Maven technology modules and executable labs.
