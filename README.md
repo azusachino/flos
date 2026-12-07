@@ -32,6 +32,16 @@ Run a Netty lab, no containers required:
 make netty-event-loop
 ```
 
+## Quick check
+
+`make check` runs the formatting check, lint, and the Maven test suite. It is the expected gate before opening a pull request.
+
+```sh
+make check
+```
+
+For docs or packaging changes, `make validate` is the fuller run.
+
 ## Repository map
 
 - `modules/` contains the Maven technology modules and executable labs.
