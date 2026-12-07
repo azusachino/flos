@@ -40,7 +40,7 @@ make netty-event-loop
 make check
 ```
 
-For docs or packaging changes, `make validate` is the fuller run.
+For docs or packaging changes, `make validate` is the fuller run. Use `make docs` to preview the tutorial locally, and `make docs-check` to run the strict docs build and frontmatter check.
 
 ## Repository map
 
