@@ -1,5 +1,5 @@
 [tools]
-maven = "3.9.12"
+maven = "3.10"
 uv = "0.13"
 java = "corretto-25.0"
 
